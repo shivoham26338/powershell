@@ -168,7 +168,7 @@ Describe "Minesweeper test cases" {
         $got | Should -BeExactly $want
     }
 
-    It "annotate 9" {
+    It "two mines separated by empty rows" {
         $got  = Get-Annotate -Minefield @(
             "     ", 
             "   * ", 

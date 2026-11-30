@@ -44,3 +44,11 @@ description = "cross"
 
 [04a260f1-b40a-4e89-839e-8dd8525abe0e]
 description = "large minefield"
+
+# Track-specific local test: two non-adjacent mines in a 5×5 grid,
+# verifying that each mine's annotation zone is computed independently.
+# The test name was previously "annotate 9" (a generated placeholder);
+# it has been renamed to "two mines separated by empty rows" for clarity.
+[e8972302-9efd-4d68-9657-285bc75ecd8d]
+description = "two mines separated by empty rows"
+include = true
